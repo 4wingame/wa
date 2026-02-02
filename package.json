@@ -12,8 +12,8 @@
    
     "homepage": "https://codecanyon.net/user/amcoders",
     "engines": {
-        "node": ">=18.16.0"
-    },
+        "node": ">=20.0.0"
+    }
     "dependencies": {
         "baileys": "7.0.0-rc.6",
         "axios": "^1.13.2",
